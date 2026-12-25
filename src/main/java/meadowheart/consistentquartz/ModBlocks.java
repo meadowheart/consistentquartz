@@ -9,6 +9,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
@@ -32,7 +33,7 @@ public class ModBlocks {
     public static final Block QUARTZ_CRYSTAL_BLOCK = register(
             ModBlockItemIds.QUARTZ_CRYSTAL_BLOCK,
             AmethystBlock::new,
-            BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ).strength(1.5F).sound(SoundType.AMETHYST).requiresCorrectToolForDrops()
+            BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ).strength(1.5F).sound(BlockSoundSets.AMETHYST_BLOCK).requiresCorrectToolForDrops()
     );
     public static final Block QUARTZ_CRYSTAL_SLAB = register(
             ModBlockItemIds.QUARTZ_CRYSTAL_SLAB,
@@ -47,27 +48,27 @@ public class ModBlocks {
     public static final Block BUDDING_QUARTZ = register(
             ModBlockItemIds.BUDDING_QUARTZ,
             BuddingQuartzBlock::new,
-            BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ).randomTicks().strength(1.5F).sound(SoundType.AMETHYST).requiresCorrectToolForDrops().pushReaction(PushReaction.POPPED)
+            BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ).randomTicks().strength(1.5F).sound(BlockSoundSets.AMETHYST_BLOCK).requiresCorrectToolForDrops().pushReaction(PushReaction.POPPED)
     );
     public static final Block QUARTZ_CLUSTER = register(
             ModBlockItemIds.QUARTZ_CLUSTER,
             (p) -> new AmethystClusterBlock(4.0F, 8.0F, p),
-            BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ).forceSolidOn().noOcclusion().sound(SoundType.AMETHYST_CLUSTER).strength(1.5F).lightLevel((_) -> 5).pushReaction(PushReaction.POPPED)
+            BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ).forceSolidOn().noOcclusion().sound(BlockSoundSets.AMETHYST_CLUSTER).strength(1.5F).lightLevel((_) -> 5).pushReaction(PushReaction.POPPED)
     );
     public static final Block LARGE_QUARTZ_BUD = register(
             ModBlockItemIds.LARGE_QUARTZ_BUD,
             (p) -> new AmethystClusterBlock(3.0F, 8.0F, p),
-            BlockBehaviour.Properties.ofFullCopy(QUARTZ_CLUSTER).sound(SoundType.LARGE_AMETHYST_BUD).lightLevel((_) -> 4)
+            BlockBehaviour.Properties.ofFullCopy(QUARTZ_CLUSTER).sound(BlockSoundSets.LARGE_AMETHYST_BUD).lightLevel((_) -> 4)
     );
     public static final Block MEDIUM_QUARTZ_BUD = register(
             ModBlockItemIds.MEDIUM_QUARTZ_BUD,
             (p) -> new AmethystClusterBlock(2.0F, 8.0F, p),
-            BlockBehaviour.Properties.ofFullCopy(QUARTZ_CLUSTER).sound(SoundType.MEDIUM_AMETHYST_BUD).lightLevel((_) -> 2)
+            BlockBehaviour.Properties.ofFullCopy(QUARTZ_CLUSTER).sound(BlockSoundSets.MEDIUM_AMETHYST_BUD).lightLevel((_) -> 2)
     );
     public static final Block SMALL_QUARTZ_BUD = register(
             ModBlockItemIds.SMALL_QUARTZ_BUD,
             (p) -> new AmethystClusterBlock(1.0F, 8.0F, p),
-            BlockBehaviour.Properties.ofFullCopy(QUARTZ_CLUSTER).sound(SoundType.SMALL_AMETHYST_BUD).lightLevel((_) -> 1)
+            BlockBehaviour.Properties.ofFullCopy(QUARTZ_CLUSTER).sound(BlockSoundSets.SMALL_AMETHYST_BUD).lightLevel((_) -> 1)
     );
     public static final Block POLISHED_AMETHYST = register(
             ModBlockItemIds.POLISHED_AMETHYST,
