@@ -20,7 +20,7 @@ The rest of the blocks added by the mod are simply purple amethyst variants of t
 In addition to the new blocks, I've also added a crafting recipe to convert crystal blocks back into amethyst shards or Nether quartz!
 
 ### Known Issues
-In Basalt Deltas, geodes may generate with a delta (lava pool) inside of or on top of them. I was able to fix a similar problem with basalt pillars by just adding all the blocks inside a quartz geode to their "CANNOT_PLACE_ON" value, but because deltas don't already have a check for disallowed blocks like basalt pillars do, and they always come last in world generation, I don't have an easy solution for them. It's not a huge issue, so I've left it alone for now.
+In Basalt Deltas, geodes may generate with a delta (lava pool) inside of or on top of them. I was able to fix a similar problem with basalt pillars by just adding all the blocks inside a quartz geode to their "CANNOT_PLACE_ON" list, but because deltas don't already have a check for disallowed blocks like basalt pillars do, and they always come last in world generation, I don't have an easy solution for them. It's not a huge issue, so I've left it alone for now.
 
 ## Future Plans
 - More version support
@@ -32,6 +32,6 @@ In Basalt Deltas, geodes may generate with a delta (lava pool) inside of or on t
 I'd like to make a version for Neoforge at some point, but I can't make any promises of when. Sinytra Connector should work in the meantime.
 
 ### Mod Compatibility?
-Consistent Quartz and Amethyst should be compatible pretty much any mod, as long as it doesn't have conflicting recipes. If you find any mod incompatibilities, please open an issue and I'll look at it when I have time.
+Consistent Quartz and Amethyst should be compatible with pretty much any mod, as long as it doesn't have conflicting recipes. If you find any mod incompatibilities, please open an issue and I'll look at it when I have time.
 
 You're welcome to include Consistent Quartz and Amethyst in modpacks!
